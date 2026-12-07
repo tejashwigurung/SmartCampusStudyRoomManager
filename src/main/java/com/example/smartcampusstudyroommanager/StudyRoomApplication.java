@@ -65,7 +65,7 @@ public class StudyRoomApplication extends Application {
             Label durationLabel = new Label("Duration (minutes):");
 
             ComboBox<Integer> durationBox = new ComboBox<>();
-            durationBox.getItems().addAll(1, 15, 30, 45, 60);
+            durationBox.getItems().addAll( 15, 30, 45, 60);
             durationBox.setValue(30);
 
             Button reserveButton = new Button("Reserve Room");
