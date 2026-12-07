@@ -28,7 +28,7 @@ public class StudyRoomApplication extends Application {
         ArrayList<Label> statusLabels = new ArrayList<>();
         ArrayList<Label> timerLabels = new ArrayList<>();
 
-        Label title = new Label("Smart Campus Study Room Manager");
+        Label title = new Label("Campus Study Room Manager");
         title.setStyle("-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #203650;");
 
         Label welcome = new Label("Find and reserve your study space");
@@ -163,7 +163,7 @@ public class StudyRoomApplication extends Application {
 
         Scene scene = new Scene(root, 800, 700);
 
-        stage.setTitle("Smart Campus Study Room Manager");
+        stage.setTitle("Campus Study Room Manager");
         stage.setScene(scene);
         stage.show();
 
