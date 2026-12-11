@@ -1,3 +1,4 @@
+
 package com.example.smartcampusstudyroommanager;
 
 public class StudyRoom {
@@ -5,16 +6,18 @@ public class StudyRoom {
     private int capacity;
     private boolean reserved;
     private int remainingTime;
+    private String studentName;
 
-    //Constructor
+    // Constructor
     public StudyRoom(String roomName, int capacity) {
         this.roomName = roomName;
         this.capacity = capacity;
         this.reserved = false;
         this.remainingTime = 0;
+        this.studentName = "";
     }
 
-    //Getter methods
+    // Getter methods
     public String getRoomName() {
         return roomName;
     }
@@ -31,20 +34,27 @@ public class StudyRoom {
         return remainingTime;
     }
 
-    // Reserve the study room
-    public void reserveRoom(int minutes) {
+    public String getStudentName() {
+        return studentName;
+    }
+
+    // Reserving the study room
+    public void reserveRoom(int minutes, String studentName) {
         if (!reserved && minutes > 0) {
             reserved = true;
             remainingTime = minutes * 60;
+            this.studentName = studentName;
         }
     }
 
-    // Release the study room
+    // Releasing the study room
     public void releaseRoom() {
         reserved = false;
         remainingTime = 0;
+        studentName = "";
     }
-    // Update the remaining time
+
+    // Updating the remaining time
     public void updateTimer() {
         if (reserved && remainingTime > 0) {
             remainingTime--;
