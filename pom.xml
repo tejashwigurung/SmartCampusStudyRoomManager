@@ -63,7 +63,7 @@
                         <id>default-cli</id>
                         <configuration>
                             <mainClass>
-                                com.example.smartcampusstudyroommanager/com.example.smartcampusstudyroommanager.HelloApplication
+                                com.example.smartcampusstudyroommanager/com.example.smartcampusstudyroommanager.StudyRoomApplication
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
