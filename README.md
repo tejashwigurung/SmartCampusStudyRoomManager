@@ -1,4 +1,4 @@
-# Campus Study Room Manager
+# Smart Campus Study Room Manager
 
 A JavaFX desktop application for managing campus study room availability and reservations through an interactive graphical user interface.
 
