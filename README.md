@@ -139,6 +139,12 @@ Potential future improvements include:
 - Student authentication.
 - Integration with a campus-wide reservation system.
 
+## Project Documentation
+
+The final project report provides a detailed overview of the program design, implementation, programming concepts, development challenges, and application functionality.
+
+[View Final Project Report (PDF)](docs/Final_Project_Report.pdf)
+
 ## Author
 
 Tejashwi Gurung  
